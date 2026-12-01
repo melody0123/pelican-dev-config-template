@@ -3,7 +3,7 @@
   "build": { "dockerfile": "Dockerfile", "context": "." },
   "workspaceFolder": "/workspaces/pelican",
   "remoteUser": "vscode",
-  "runArgs": ["--hostname", "pelican-dev", "--userns=keep-id", "--cap-add=CAP_SYS_PTRACE"],
+  "runArgs": ["--hostname", "pelican-dev", "--userns=keep-id"],
   "mounts": [
     "type=volume,source=persist-store,target=/home/vscode/.persist"
   ],
